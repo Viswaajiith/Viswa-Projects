@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="theme-color" content="#0a0a0f">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="description" content="A funky, premium long-distance birthday experience">
+    <title>Funky Birthday Care Package</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;800&family=Space+Grotesk:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Initial Loading Screen to build hype -->
+    <div id="loader" class="loader-container">
+        <div class="loader-text">ESTABLISHING LONG-DISTANCE CONNECTION...</div>
+        <div class="progress-bar">
+            <div class="progress"></div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main id="main-content" class="hidden">
+        <!-- Animated Background -->
+        <div class="background-grid"></div>
+        
+        <header class="hero">
+            <h1 class="glitch" data-text="HAPPY BIRTHDAY">HAPPY BIRTHDAY</h1>
+            <p class="subtitle">DISTANCE MEANS NOTHING WHEN YOU'RE THIS FUNKY</p>
+        </header>
+
+        <section class="card-container">
+            <!-- Card 1: The Message -->
+            <article class="funky-card message-card" onclick="openModal('message')" tabindex="0">
+                <div class="card-icon">💌</div>
+                <h2>The Message</h2>
+                <p>Incoming transmission from across the miles...</p>
+                <button class="action-btn">Read Now</button>
+            </article>
+
+            <!-- Card 2: The Soundtrack -->
+            <article class="funky-card music-card" onclick="openModal('music')" tabindex="0">
+                <div class="card-icon">🎧</div>
+                <h2>The Mixtape</h2>
+                <p>Custom beats to celebrate your special day.</p>
+                <button class="action-btn">Listen</button>
+            </article>
+
+            <!-- Card 3: The Gift -->
+            <article class="funky-card gift-card" onclick="openModal('gift')" tabindex="0">
+                <div class="card-icon">🧾</div>
+                <h2>The Invoice</h2>
+                <p>An official document regarding your pending treat.</p>
+                <button class="action-btn">Open Bill</button>
+            </article>
+        </section>
+    </main>
+
+    <!-- Modals (Dynamic Content) -->
+    <div id="modal-container" class="modal-wrapper hidden">
+        <div class="modal-backdrop" onclick="closeModal()"></div>
+        <div class="modal-content funky-border">
+            <button class="close-btn" onclick="closeModal()">×</button>
+            <div id="modal-body"></div>
+        </div>
+    </div>
+
+    <!-- Canvas for Confetti Fireworks -->
+    <canvas id="confetti-canvas"></canvas>
+
+    <!-- JS dependencies and custom script -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
